@@ -30,4 +30,6 @@
 
 ### [Zoo Management System](Q2/Zoo%20Management%20System)
 
-### [PolymorphismAct1](Q2/sg11_polymorphismact1.py)
+### [Polymorphism Activity 1](Q2/sg11_polymorphismact1.py)
+
+### [Polymorphism Activity 2](Q2/sg11_polymorphismact2.py)
