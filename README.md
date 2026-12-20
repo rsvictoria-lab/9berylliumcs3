@@ -13,7 +13,7 @@
 
 ### [Class Object](Q1/classObjectUML.md)
 
-### [Computational Thinking Skills]
+### [Computational Thinking Skills](Q1/CTSkills)
 
 ### [OOPAct](Q1/classObjectUML.md)
 
